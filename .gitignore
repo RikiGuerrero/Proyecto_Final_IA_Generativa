@@ -1,0 +1,10 @@
+# Secretos
+.env
+
+# Índice vectorial (se regenera al ejecutar el notebook)
+chroma_db/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
